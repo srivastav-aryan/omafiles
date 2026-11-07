@@ -19,3 +19,4 @@ source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zs
 
 # PATH & Environment Overrides
 export PATH="/home/aryan/.local/bin:$PATH"
+
