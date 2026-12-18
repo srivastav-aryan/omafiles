@@ -1,24 +1,13 @@
 return {
 	{
-		"rose-pine/neovim",
-		name = "rose-pine",
+		"https://git.sr.ht/~p00f/alabaster.nvim",
 		priority = 1000,
-
-		opts = {
-			variant = "main",
-
-			styles = {
-				bold = true,
-				italic = true,
-				transparency = true,
-			},
-		},
 	},
 
 	{
 		"LazyVim/LazyVim",
 		opts = {
-			colorscheme = "rose-pine",
+			colorscheme = "alabaster",
 		},
 	},
 }

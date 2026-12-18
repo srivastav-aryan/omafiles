@@ -1,3 +1,5 @@
+-- Wispr Flow: starts it at login. Added by its installer, removed by its --uninstall.
+hl.on("hyprland.start", function() hl.exec_cmd("\"/home/aryan/.config/wispr-flow/hyprland-autostart\"") end)
 -- Learn how to configure Hyprland: https://wiki.hypr.land/Configuring/Start/
 
 -- Omarchy bootstrap & defaults loader (REQUIRED)

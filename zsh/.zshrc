@@ -1,3 +1,5 @@
+unfunction try 2>/dev/null
+
 # If not running interactively, don't do anything
 [[ $- != *i* ]] && return
 
@@ -18,5 +20,4 @@ source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
 source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 
 # PATH & Environment Overrides
-export PATH="/home/aryan/.local/bin:$PATH"
-
+export PATH="/home/aryan/.local/bin:$(go env GOPATH)/bin:$PATH"
